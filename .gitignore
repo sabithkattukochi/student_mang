@@ -1,0 +1,23 @@
+# User uploaded student photos (keep security files)
+uploads/students/*
+!uploads/students/.htaccess
+!uploads/students/index.php
+
+# Environment / local secrets
+.env
+.env.local
+config/local.php
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
